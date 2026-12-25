@@ -1,0 +1,13 @@
+# Dependencies & temp files
+node_modules/
+tmp/
+temp/
+*.log
+debug.log
+.DS_Store
+Thumbs.db
+
+# Screenshots & local test scripts
+*.png
+*.py
+verify_*.json
